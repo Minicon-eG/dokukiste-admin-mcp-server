@@ -1,8 +1,8 @@
 # API coverage
 
-Baseline: public DokuKiste OpenAPI 3.0.4, API v13.90.0, verified against backend release commit `ac692f81685479a1c65a32375683da97d68bf7b1`. Only the public API specification and reviewed route metadata are included; backend source code is not distributed.
+Baseline: public DokuKiste OpenAPI 3.0.4, API v13.95.6, verified against backend release commit `716f5eb8816435c9901998a181cf6dbbd8783b25`. Only the public API specification and reviewed route metadata are included; backend source code is not distributed.
 
-This profile contains **533 reviewed HTTP operations**, including backward-compatible route aliases. The companion profile is disjoint. Read-only mode exposes only operations explicitly classified as read-only. The capabilities tool reports the actual instance version and available count.
+This profile contains **535 reviewed HTTP operations**, including backward-compatible route aliases. The companion profile is disjoint. Read-only mode exposes only operations explicitly classified as read-only. The capabilities tool reports the actual instance version and available count.
 
 Live mode loads the instance's specification on startup. Reviewed methods/routes must still exist; schemas come from that instance. Newly added or unreviewed methods/routes are not automatically exposed. The weekly contract workflow detects changed/removed inputs and new unreviewed routes. Update the reviewed policy before releasing support for new operations.
 
@@ -19,7 +19,8 @@ Browser login/registration/password flows, OAuth callbacks, webhook receivers, p
 | AccountingOpos | 3 |
 | AccountingPaymentHold | 4 |
 | AccountingProvision | 2 |
-| AccountingReports | 6 |
+| AccountingReports | 7 |
+| AccountingSkrSpecialAccounts | 1 |
 | AccountingTaxProfile | 1 |
 | AccountingTypeConfiguration | 4 |
 | AccountingVat | 2 |
