@@ -97,7 +97,7 @@ Binary inputs use `{"filename":"document.pdf","mimeType":"application/pdf","data
 | `DOKUKISTE_MAX_BYTES` | Per-call payload limit | `16777216` |
 | `DOKUKISTE_ALLOW_HTTP` | Allow a trusted non-loopback HTTP instance | `false` |
 
-Live mode fetches `/swagger/v1/swagger.json` and uses the instance's current request schemas. A discovery failure stops startup with an error; it never silently falls back to an obsolete API. Snapshot mode explicitly uses the bundled 13.80.0 contract. HTTPS is required except for loopback or an explicit trusted HTTP configuration. Redirects are rejected so credentials stay on the configured instance.
+Live mode fetches `/swagger/v1/swagger.json` and uses the instance's current request schemas. A discovery failure stops startup with an error; it never silently falls back to an obsolete API. Snapshot mode explicitly uses the bundled 13.80.0 contract; the request schemas of `PUT /api/feature-modules` and `PUT /api/accounting/journal/{id}/accounts` follow 13.95.6. HTTPS is required except for loopback or an explicit trusted HTTP configuration. Redirects are rejected so credentials stay on the configured instance.
 
 ## Docker
 
